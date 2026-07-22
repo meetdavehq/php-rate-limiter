@@ -1,0 +1,28 @@
+{
+  "name": "meetdavehq/php-rate-limiter",
+  "description": "Framework-agnostic fixed-window rate limiter for PHP APIs — Array store + pluggable storage",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["rate-limit", "throttle", "api", "saas", "fixed-window", "php"],
+  "homepage": "https://meetdave.space",
+  "authors": [
+    {
+      "name": "Dave",
+      "email": "olumefundavid@gmail.com",
+      "homepage": "https://meetdave.space",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/meetdavehq/php-rate-limiter/issues",
+    "source": "https://github.com/meetdavehq/php-rate-limiter"
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "Meetdavehq\\RateLimit\\": "src/"
+    }
+  }
+}
