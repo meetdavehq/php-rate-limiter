@@ -1,6 +1,6 @@
 {
   "name": "meetdavehq/php-rate-limiter",
-  "description": "Framework-agnostic fixed-window rate limiter for PHP APIs — Array store + pluggable storage",
+  "description": "Problem: APIs need per-key throttles without half-baked Redis snippets. Solution: fixed-window PHP rate limiter with headers + pluggable Store.",
   "type": "library",
   "license": "MIT",
   "keywords": ["rate-limit", "throttle", "api", "saas", "fixed-window", "php"],

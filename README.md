@@ -7,19 +7,19 @@
 [![Portfolio](https://img.shields.io/badge/portfolio-meetdave.space-purple)](https://meetdave.space)
 [![GitHub](https://img.shields.io/badge/GitHub-meetdavehq-181717?logo=github)](https://github.com/meetdavehq)
 
-> **PHP package:** fixed-window rate limiter for APIs and login throttling — works with plain PHP; plug in Redis via `Store`.
+> **PHP package:** fixed-window rate limiter for APIs and login throttling. Plain PHP today; plug Redis in via `Store`.
 
 ---
 
-## Source of the problem (real life)
+## About
 
-Every SaaS API needs “60 req/min per key” and “5 login attempts per 15 min”. People re-copy Redis `INCR` snippets, forget `Retry-After`, or hard-code limits without headers.
+| | |
+|---|---|
+| **Problem** | APIs and logins need per-key throttles. Teams paste Redis `INCR` snippets, skip `Retry-After` / `X-RateLimit-*` headers, or block everything instead of one key. |
+| **Solution** | `attempt(key, max, window)` returns allow/deny plus remaining count, reset time, and HTTP headers. `ArrayStore` for single process; `Store` interface for Redis/multi-node. |
+| **Full write-up** | [ABOUT.md](ABOUT.md) |
 
-**Sources:**
-
-- [SO — How to implement rate limiting using Redis](https://stackoverflow.com/questions/13175050/how-to-implement-rate-limiting-using-redis)
-- [SO — PHP rate limiting client](https://stackoverflow.com/questions/4257678/php-rate-limiting-client)
-- [SO — What's a good rate limiting algorithm?](https://stackoverflow.com/questions/667508/whats-a-good-rate-limiting-algorithm)
+**Sources:** [Redis rate limiting](https://stackoverflow.com/questions/13175050/how-to-implement-rate-limiting-using-redis) · [PHP rate limiting](https://stackoverflow.com/questions/4257678/php-rate-limiting-client)
 
 ## Installation
 
